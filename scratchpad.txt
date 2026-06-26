@@ -1,0 +1,2 @@
+The SuperAnnotate article outlines five major 2025 generative AI trends: Agentic AI (autonomous AI agents), heightened emphasis on high-quality data for model performance, widespread enterprise AI adoption, rapid expansion of multimodal and open-source models, and the push for thoughtful AI regulation to ensure responsible deployment.
+---
